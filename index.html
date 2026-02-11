@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TheMealDB Explorer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>TheMealDB <span>Explorer</span></h1>
+  <p>Consumo de API pública con navegación correcta</p>
+</header>
+
+<main>
+
+  <section id="categories-section">
+    <h2>Categorías</h2>
+    <div id="categories" class="grid"></div>
+  </section>
+
+  <section id="meals-section">
+    <h2 id="meals-title">Comidas</h2>
+    <div id="meals" class="grid"></div>
+  </section>
+
+</main>
+
+<div id="modal" class="modal hidden">
+  <div class="modal-content">
+    <button class="close" onclick="closeDetail()">✖</button>
+    <h2 id="detail-name"></h2>
+    <img id="detail-img">
+    <p><strong>Categoría:</strong> <span id="detail-category"></span></p>
+    <p><strong>Área:</strong> <span id="detail-area"></span></p>
+    <p id="detail-instructions"></p>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
